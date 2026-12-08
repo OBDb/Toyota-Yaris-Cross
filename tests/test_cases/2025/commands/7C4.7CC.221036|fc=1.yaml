@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     YCROSS_HVAC_SET_RAW: 13
   response: 7CC046210360D
+- expected_values:
+    YCROSS_HVAC_SET_RAW: 14
+  response: 7CC046210360E

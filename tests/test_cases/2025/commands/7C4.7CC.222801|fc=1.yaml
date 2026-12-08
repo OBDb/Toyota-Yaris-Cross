@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     YCROSS_BLOWER: 4
   response: 7CC0462280104
+- expected_values:
+    YCROSS_BLOWER: 7
+  response: 7CC0462280110

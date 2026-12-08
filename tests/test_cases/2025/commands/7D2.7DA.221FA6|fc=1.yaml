@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     YCROSS_ODO_1FA6: 9753.8
   response: 7DA07621FA600017D02
+- expected_values:
+    YCROSS_ODO_1FA6: 12675.4
+  response: 7DA07621FA60001EF22

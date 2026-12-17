@@ -1,17 +1,23 @@
 command_id: 7D2.7DA.221F9A|f=2022-
 test_cases:
 - expected_values:
-    YCROSS_HVBAT_C: 98.2
-    YCROSS_HVBAT_V: 162
+    YCROSS_HVBAT_C: 62.8
+    YCROSS_HVBAT_V: 161
   response: |-
     7DA1009621F9A0E0028
-    7DA218003D600000000
+    7DA2140027400000000
 - expected_values:
     YCROSS_HVBAT_C: 54.3
     YCROSS_HVBAT_V: 163
   response: |-
     7DA1009621F9A0E0028
     7DA21C0021F00000000
+- expected_values:
+    YCROSS_HVBAT_C: 73.2
+    YCROSS_HVBAT_V: 164
+  response: |-
+    7DA1009621F9A0E0029
+    7DA210002DC00000000
 - expected_values:
     YCROSS_HVBAT_C: 73.6
     YCROSS_HVBAT_V: 164

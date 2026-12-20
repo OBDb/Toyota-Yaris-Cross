@@ -12,3 +12,7 @@ test_cases:
     YCROSS_ENG_ODO_RAW: 12800
     YCROSS_ENG_ODO_UNIT: KM
   response: '7080762010301003200'
+- expected_values:
+    YCROSS_ENG_ODO_RAW: 13056
+    YCROSS_ENG_ODO_UNIT: KM
+  response: '7080762010301003300'
